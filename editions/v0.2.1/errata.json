@@ -1,0 +1,130 @@
+{
+  "version": "0.2.1",
+  "base_version": "0.2.0",
+  "base_version_doi": "10.5281/zenodo.24442957",
+  "base_archive_sha256": "b454ab32d5462922a5626f9adc064f0e146d98653d5a1892135abbc184d014ff",
+  "concept_doi": "10.5281/zenodo.24442938",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI inspection of the listed image regions with prior proposals visible. No new whole-volume review, human verification or expert review.",
+  "position_convention": "Zero-based Unicode codepoint spans in the full JSON text string, end excluded. JSON arrays are zero-based. Unprefixed and result_ fields give previous and current positions respectively. Each bbox is an approximate column region [left,top,right,bottom] in pixels from the top left at image_size. image_sha256 refers to the inspected page raster. base_image_sha256 identifies the corresponding scan in the previous edition. Renditions of the same page can have different hashes.",
+  "entries": [
+    {
+      "id": "E02",
+      "unit": "f022-c03",
+      "json_path": "pages[21].surfaces[0].units[2].text",
+      "start": 10,
+      "end": 11,
+      "before": "內",
+      "after": "内",
+      "result_unit": "f022-c03",
+      "result_json_path": "pages[21].surfaces[0].units[2].text",
+      "result_start": 10,
+      "result_end": 11,
+      "candidate": "内",
+      "decision": "採改",
+      "reason": "「治」下字中豎穿出冂上方，內部兩筆分開，取「内」。",
+      "source_image": "https://content.staatsbibliothek-berlin.de/dc/3348761158-0022/full/full/0/default.jpg",
+      "image_sha256": "3e04555bcc9ea9435adf3f75a25d1d937bbc23925fd3afe900f33222506579ae",
+      "base_image_sha256": "3e04555bcc9ea9435adf3f75a25d1d937bbc23925fd3afe900f33222506579ae",
+      "image_size": [
+        1413,
+        2539
+      ],
+      "bbox": [
+        659,
+        143,
+        864,
+        2453
+      ]
+    }
+  ],
+  "retained": [
+    {
+      "id": "E01",
+      "unit": "f006-c03",
+      "json_path": "pages[5].surfaces[0].units[2].text",
+      "start": 18,
+      "end": 19,
+      "before": "逢",
+      "after": "逢",
+      "result_unit": "f006-c03",
+      "result_json_path": "pages[5].surfaces[0].units[2].text",
+      "result_start": 18,
+      "result_end": 19,
+      "candidate": "達",
+      "decision": "保留",
+      "reason": "「前」上下二字皆見夂形與豐字上部的交叉橫豎，兩字輪廓相應，保留後一「逢」。",
+      "source_image": "https://content.staatsbibliothek-berlin.de/dc/3348761158-0006/full/full/0/default.jpg",
+      "image_sha256": "ffdd84cf09faec13427adce007825d29deb38ab3160c8e8e440f2d63dee98855",
+      "base_image_sha256": "ffdd84cf09faec13427adce007825d29deb38ab3160c8e8e440f2d63dee98855",
+      "image_size": [
+        1413,
+        2540
+      ],
+      "bbox": [
+        672,
+        143,
+        876,
+        2454
+      ]
+    },
+    {
+      "id": "E03",
+      "unit": "f022-c06",
+      "json_path": "pages[21].surfaces[0].units[5].text",
+      "start": 8,
+      "end": 9,
+      "before": "様",
+      "after": "様",
+      "result_unit": "f022-c06",
+      "result_json_path": "pages[21].surfaces[0].units[5].text",
+      "result_start": 8,
+      "result_end": 9,
+      "candidate": "樣",
+      "decision": "待判",
+      "reason": "右下數筆連寫，收筆有長鉤，未足分清永與水的筆序，暫留「様」。",
+      "source_image": "https://content.staatsbibliothek-berlin.de/dc/3348761158-0022/full/full/0/default.jpg",
+      "image_sha256": "3e04555bcc9ea9435adf3f75a25d1d937bbc23925fd3afe900f33222506579ae",
+      "base_image_sha256": "3e04555bcc9ea9435adf3f75a25d1d937bbc23925fd3afe900f33222506579ae",
+      "image_size": [
+        1413,
+        2539
+      ],
+      "bbox": [
+        20,
+        143,
+        225,
+        2453
+      ]
+    }
+  ],
+  "index_alignment": [
+    {
+      "action": "index_existing_alternatives",
+      "record": {
+        "unit_id": "f005-c05",
+        "surface_text": "〔疾／癆？〕",
+        "span": [
+          1,
+          7
+        ],
+        "resolution": "unresolved"
+      },
+      "prior_change_index": 0
+    },
+    {
+      "action": "retire_previous_span",
+      "record": {
+        "unit_id": "f034-n01",
+        "span": [
+          10,
+          13
+        ],
+        "surface_text": "〔疑〕",
+        "resolution": "unresolved"
+      },
+      "prior_change_index": 1
+    }
+  ],
+  "index_note": "另依前版 corrections.json 同步疑字索引。第 34 幅的「鎰」已在前版取代「鑑〔疑〕」，將舊定位存入校記，並同步相關說明。第 5 幅「〔疾／癆？〕」補列定位。這項同步不更動字句的取文，未新增回圖裁定。"
+}
